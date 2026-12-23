@@ -1,0 +1,47 @@
+
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "persian-name-matcher"
+version = "0.1.0"
+description = "Persian-first fuzzy matching for personal names"
+readme = "README.md"
+requires-python = ">=3.10"
+
+authors = [
+    { name = "Siavash Hakim", email = "siavashakim@gmail.com" }
+]
+
+license = "MIT"
+
+keywords = [
+    "persian",
+    "farsi",
+    "arabic",
+    "name-matching",
+    "fuzzy-matching",
+    "normalization",
+    "rapidfuzz"
+]
+
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Operating System :: OS Independent"
+]
+
+dependencies = [
+    "rapidfuzz>=3.0"
+]
+
+[project.urls]
+Homepage = "https://github.com/siava-sh/persian-name-matcher"
+Repository = "https://github.com/siava-sh/persian-name-matcher"
+Issues = "https://github.com/siava-sh/persian-name-matcher/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["persian_name_matcher*"]
+exclude = ["tests*"]
